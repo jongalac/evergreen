@@ -1,5 +1,7 @@
 # About
 
+> This repository is a fork of [Evergreen](https://github.com/EUCPilots/evergreen-module). This branch preserves an older snapshot. See the upstream repository for current project documentation, releases and issue reporting.
+
 [![License][license-badge]][license]
 [![PowerShell Gallery Version][psgallery-version-badge]][psgallery]
 [![PowerShell Gallery][psgallery-badge]][psgallery]
